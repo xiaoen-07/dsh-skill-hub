@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img">
+  <title>Skill hub panel: a sidebar entry opening a page with a search bar, a checked skill row marked as suggested, a second skill row, and a plugin row with enable and remove buttons</title>
+  <rect x="0" y="0" width="640" height="300" fill="#f4f6fb"/>
+  <rect x="32" y="32" width="576" height="236" rx="14" fill="#ffffff" stroke="#d9e0ee"/>
+
+  <!-- left rail: 4 icons, the panel's own entry highlighted -->
+  <rect x="48" y="48" width="44" height="204" rx="10" fill="#eef2fa"/>
+  <rect x="58" y="60" width="24" height="24" rx="6" fill="#c9d6ee"/>
+  <rect x="58" y="94" width="24" height="24" rx="6" fill="#c9d6ee"/>
+  <rect x="58" y="128" width="24" height="24" rx="6" fill="#2f6fe0"/>
+  <path d="M64 141h8M64 137h12M64 145h5" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="58" y="162" width="24" height="24" rx="6" fill="#c9d6ee"/>
+  <rect x="52" y="124" width="36" height="32" rx="9" fill="none" stroke="#2f6fe0" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <!-- page header -->
+  <rect x="108" y="54" width="132" height="12" rx="6" fill="#22314d"/>
+  <rect x="108" y="76" width="300" height="8" rx="4" fill="#c9d3e6"/>
+
+  <!-- search bar with a clear affordance -->
+  <rect x="108" y="96" width="452" height="26" rx="8" fill="#f7f9fd" stroke="#d9e0ee"/>
+  <circle cx="126" cy="109" r="5.5" fill="none" stroke="#93a3bf" stroke-width="1.8"/>
+  <path d="M130 113l4 4" stroke="#93a3bf" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="142" y="105" width="86" height="8" rx="4" fill="#c9d3e6"/>
+  <circle cx="546" cy="109" r="7" fill="#e6ecf7"/>
+  <path d="M543 106l6 6M549 106l-6 6" stroke="#8b9bb8" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- section label -->
+  <rect x="108" y="136" width="72" height="9" rx="4" fill="#5b6b8a"/>
+
+  <!-- skill row 1: checked and marked as suggested -->
+  <rect x="108" y="154" width="452" height="30" rx="8" fill="#ffffff" stroke="#2f6fe0"/>
+  <rect x="120" y="164" width="12" height="12" rx="3" fill="#2f6fe0"/>
+  <path d="M122.5 170l3 3 5-5.5" stroke="#ffffff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="142" y="162" width="96" height="8" rx="4" fill="#22314d"/>
+  <rect x="248" y="161" width="52" height="10" rx="5" fill="#dbe6ff" stroke="#2f6fe0"/>
+  <rect x="142" y="174" width="250" height="6" rx="3" fill="#c9d3e6"/>
+
+  <!-- skill row 2: unchecked -->
+  <rect x="108" y="192" width="452" height="30" rx="8" fill="#ffffff" stroke="#e2e8f4"/>
+  <rect x="120" y="202" width="12" height="12" rx="3" fill="#ffffff" stroke="#b9c6de" stroke-width="1.6"/>
+  <rect x="142" y="200" width="118" height="8" rx="4" fill="#22314d"/>
+  <rect x="142" y="212" width="300" height="6" rx="3" fill="#d7deea"/>
+
+  <!-- plugin row: enabled dot, name, enable and remove buttons -->
+  <rect x="108" y="230" width="452" height="30" rx="8" fill="#ffffff" stroke="#e2e8f4"/>
+  <circle cx="118" cy="245" r="3.5" fill="#25b57d"/>
+  <rect x="130" y="241" width="104" height="8" rx="4" fill="#22314d"/>
+  <rect x="130" y="252" width="180" height="5" rx="2.5" fill="#d7deea"/>
+  <rect x="452" y="236" width="42" height="18" rx="6" fill="#ffffff" stroke="#c9d3e6"/>
+  <rect x="461" y="243" width="24" height="4" rx="2" fill="#7f8fa9"/>
+  <rect x="500" y="236" width="52" height="18" rx="6" fill="#ffffff" stroke="#f0b3b3"/>
+  <rect x="511" y="243" width="30" height="4" rx="2" fill="#e06767"/>
+</svg>

@@ -1,0 +1,67 @@
+{
+  "name": "dsh-skill-hub",
+  "version": "0.4.3",
+  "private": false,
+  "type": "module",
+  "description": "Skills and plugins panel for DeepSeek Harness: lists every skill and plugin on this machine, suggests the skills a conversation needs, activates a checked skill by inlining its instructions, searches both lists, re-detects installs, and enables or removes bundles.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "skill",
+    "plugin",
+    "sidebar"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiaoen-07/dsh-skill-hub.git"
+  },
+  "homepage": "https://github.com/xiaoen-07/dsh-skill-hub#readme",
+  "bugs": {
+    "url": "https://github.com/xiaoen-07/dsh-skill-hub/issues"
+  },
+  "author": "xiaoen-07",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/preview.svg",
+    "docs/DETAIL.md",
+    "docs/DETAIL.zh.md",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    },
+    "engines": {
+      "dsh": ">=0.2.2-rc.1"
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

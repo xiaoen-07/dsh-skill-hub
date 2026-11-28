@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "title": "Skills & plugins",
+    "description": "Adds a Skills & plugins entry between Context insights and More. It lists the skills this conversation can see and every plugin installed in the profile, suggests up to four skills from the conversation's own text (apply them in one click), and turns a checked skill into standing instructions: the Host inlines its full body into each of that conversation's requests, so no skill tool call is needed. Search covers both lists (literal match first, then bilingual keyword expansion such as PPT→pptx or 沙箱→sandbox). Re-detect rereads skills, plugins and the selection and reports what changed. A bundle row can be enabled or disabled; removable bundles also offer a two-step removal. Not-installed official on-demand packages stay hidden behind a switch, host-managed core bundles show why they cannot switch, and this plugin's own row offers neither. Limits: a check applies from the next request and never rewrites past turns, recommendations are local keyword scoring rather than a model decision, and toggling a plugin with its own UI syncs fully only after a page refresh.",
+    "detail": "docs/DETAIL.md"
+  },
+  "skillHub": {
+    "panel": "Skills & plugins"
+  }
+}
