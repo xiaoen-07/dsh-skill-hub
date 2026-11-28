@@ -1,4 +1,4 @@
-# dsh-skill-hub
+﻿# dsh-skill-hub
 
 DeepSeek Harness 的技能与插件面板：左侧栏多一栏，把这台机器上装了哪些技能、哪些插件摊开给你看，按当前对话推荐该用哪个技能，勾上就生效。
 
@@ -21,8 +21,8 @@ dsh plugin add dsh-skill-hub
 从 GitHub（不需要 registry）：
 
 ```bash
-dsh plugin add github:OWNER/dsh-skill-hub
-dsh plugin add git+https://github.com/OWNER/dsh-skill-hub.git#v0.4.3
+dsh plugin add github:xiaoen-07/dsh-skill-hub
+dsh plugin add git+https://github.com/xiaoen-07/dsh-skill-hub.git#v0.4.3
 ```
 
 本地源码 / tarball：

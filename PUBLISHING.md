@@ -1,15 +1,15 @@
-# 发布到 GitHub / npm
+﻿# 发布到 GitHub / npm
 
 包名 `dsh-skill-hub`，版本见 `package.json`。仓库根目录 = 本目录（`packages/dsh-skill-hub`）。
 
 ## 1. 先补三个字段
 
-`package.json` 里把 `OWNER` 换成你的 GitHub 用户名（我留了占位，不替你编）：
+`package.json` 里把 `xiaoen-07` 换成你的 GitHub 用户名（我留了占位，不替你编）：
 
 ```json
-"repository": { "type": "git", "url": "git+https://github.com/OWNER/dsh-skill-hub.git" },
-"homepage": "https://github.com/OWNER/dsh-skill-hub#readme",
-"bugs": { "url": "https://github.com/OWNER/dsh-skill-hub/issues" }
+"repository": { "type": "git", "url": "git+https://github.com/xiaoen-07/dsh-skill-hub.git" },
+"homepage": "https://github.com/xiaoen-07/dsh-skill-hub#readme",
+"bugs": { "url": "https://github.com/xiaoen-07/dsh-skill-hub/issues" }
 ```
 
 ## 2. 推到 GitHub
@@ -20,7 +20,7 @@ git init
 git add -A
 git commit -m "feat: skill hub panel for DeepSeek Harness 0.4.3"
 git branch -M main
-git remote add origin git@github.com:OWNER/dsh-skill-hub.git
+git remote add origin git@github.com:xiaoen-07/dsh-skill-hub.git
 git push -u origin main
 ```
 
@@ -29,10 +29,10 @@ git push -u origin main
 DSH 的安装器认得四种 git 写法（`@deepseek-ai/dsh-plugin-manager` 的 `parseInstallSpec`）：
 
 ```bash
-dsh plugin add github:OWNER/dsh-skill-hub          # 简写
-dsh plugin add git+https://github.com/OWNER/dsh-skill-hub.git
-dsh plugin add https://github.com/OWNER/dsh-skill-hub      # hosted URL
-dsh plugin add git+ssh://git@github.com/OWNER/dsh-skill-hub.git
+dsh plugin add github:xiaoen-07/dsh-skill-hub          # 简写
+dsh plugin add git+https://github.com/xiaoen-07/dsh-skill-hub.git
+dsh plugin add https://github.com/xiaoen-07/dsh-skill-hub      # hosted URL
+dsh plugin add git+ssh://git@github.com/xiaoen-07/dsh-skill-hub.git
 ```
 
 要钉版本就加 `#v0.4.3` 或 `#<commit>`。GitHub 源会先做连通性检查再跑 pnpm，私有仓库用 SSH 形式。
