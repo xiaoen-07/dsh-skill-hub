@@ -1,4 +1,4 @@
-﻿# 发布到 GitHub / npm
+# 发布到 GitHub / npm
 
 包名 `dsh-skill-hub`，版本见 `package.json`。仓库根目录 = 本目录（`packages/dsh-skill-hub`）。
 
@@ -37,7 +37,7 @@ dsh plugin add git+ssh://git@github.com/xiaoen-07/dsh-skill-hub.git
 
 要钉版本就加 `#v0.4.3` 或 `#<commit>`。GitHub 源会先做连通性检查再跑 pnpm，私有仓库用 SSH 形式。
 
-注意：从 git 安装装的是仓库里的全部文件（`files` 字段对 git 安装不生效），所以 `dist/`、`.playwright-mcp/` 这类目录别提交——`.gitignore` 已经挡掉。
+从 git 安装时 pnpm 会按 `files` 字段打包仓库内容（实测：装完只有 11 个运行时文件，`.github`、`PUBLISHING.md` 都不会进去），所以 `files` 依然生效；但 `dist/`、临时产物这类东西仍不该提交，`.gitignore` 已经挡了。
 
 ## 3. 发到 npm（可选，但用户安装最省事）
 
